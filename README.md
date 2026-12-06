@@ -136,3 +136,8 @@ Some employee groups have relatively small sample sizes, which means their attri
 Project Outcome
 
 This project provided practical experience in using Microsoft Excel to clean, analyze, summarize, and visualize HR data. It demonstrates how raw data can be transformed into meaningful findings and recommendations.
+
+Dashboard Preview
+
+The project dashboard is available as a two-page PDF.
+[View the IBM HR Analytics Dashboard (PDF)](IBM_HR_Analytics_Dashboard.pdf)
